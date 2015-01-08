@@ -1,5 +1,3 @@
-# Actions' variables and arguments
-
 This page contains description for each action. For each action you can see its variables for configuration file and CLI arguments as well.
 
 ## syncdown
